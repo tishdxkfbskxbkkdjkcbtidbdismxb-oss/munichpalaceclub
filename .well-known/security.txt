@@ -1,0 +1,4 @@
+Contact: mailto:security@munichpalaceclub.example
+Expires: 2027-05-27T14:22:27.226Z
+Preferred-Languages: en, de, fr
+Canonical: https://tishdxkfbskxbkkdjkcbtidbdismxb-oss.github.io/.well-known/security.txt

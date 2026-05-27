@@ -1,0 +1,20 @@
+# robots.txt for https://tishdxkfbskxbkkdjkcbtidbdismxb-oss.github.io/munichpalaceclub/
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+# Sitemaps
+Sitemap: https://tishdxkfbskxbkkdjkcbtidbdismxb-oss.github.io/munichpalaceclub/sitemap.xml
+Host: https://tishdxkfbskxbkkdjkcbtidbdismxb-oss.github.io/munichpalaceclub/

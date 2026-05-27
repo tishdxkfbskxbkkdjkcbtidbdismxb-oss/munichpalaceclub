@@ -1,2 +1,0 @@
-# munichpalaceclub
-Munich Palace Club

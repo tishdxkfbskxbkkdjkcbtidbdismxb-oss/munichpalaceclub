@@ -1,0 +1,9 @@
+/* TEAM */
+Hospitality: Munich Palace Club team
+Concierge: 24/7
+Location: Munchen, DE
+
+/* SITE */
+Last update: 2026-05-27
+Language: English
+Standards: HTML5, CSS3, Schema.org
